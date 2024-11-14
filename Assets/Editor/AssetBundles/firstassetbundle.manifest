@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 2940913838
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b499d5e25f6a2f77fe453667c81d3ac9
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 65c2ee956cfb2792802fea132147cd72
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: b499d5e25f6a2f77fe453667c81d3ac9
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 84
+  Script: {instanceID: 0}
+- Class: 328
+  Script: {instanceID: 0}
+- Class: 329
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/AssetBundleWanted/videoPlayers.prefab
+Dependencies: []
